@@ -47,5 +47,7 @@ public class Ejemplo17_array {
             System.out.println();
         }
         entrada.close();
+
+        System.out.println("Juego Completado");
     }
 }
